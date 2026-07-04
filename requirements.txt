@@ -1,0 +1,19 @@
+# PROTOURISME RAG chatbot — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# Core LLM + RAG stack
+python-dotenv>=1.0
+langchain-core>=0.3
+langchain-chroma>=0.1
+langchain-community>=0.3
+langchain-groq>=0.2
+
+# Embeddings (HuggingFace sentence-transformers, used by ingest.py / ask.py)
+sentence-transformers>=2.2
+
+# Document ingestion (Docs/*.docx -> Chroma)
+docx2txt>=0.8
+
+# Live, read-only MongoDB marketplace retrieval (Atlas SRV needs dnspython,
+# pulled in by the [srv] extra).
+pymongo[srv]>=4.10,<5

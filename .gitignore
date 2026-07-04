@@ -1,0 +1,45 @@
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+.venv/
+venv/
+env/
+ENV/
+
+# Test, type-check, and coverage artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# RAG/vector-store runtime data
+chroma_db/
+
+# Generated extractor output
+backend_acces/output/
+
+# Node/dependency artifacts
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
